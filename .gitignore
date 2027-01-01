@@ -1,0 +1,44 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Database files
+*.duckdb
+*.duckdb.wal
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Test cache
+.pytest_cache/
+
+# Generated reports
+investigation_reports/*
+!investigation_reports/.gitkeep
+# RiskGuard datasets
+data/raw/
+data/processed/
+
+# Database backups
+database/
+
+# Sensitive files
+*.csv
+*.xlsx
+*.parquet
+*.db
